@@ -1,0 +1,18 @@
+/*
+ * Plik style.css
+ * Używamy Tailwind CSS, więc ten plik jest głównie placeholderem dla niestandardowych stylów.
+ * W tej aplikacji Tailwind jest ładowany przez CDN i używany bezpośrednio w HTML/PHP.
+ * Zostawiamy plik, aby zachować strukturę katalogów.
+ */
+
+/* * Przykład niestandardowej czcionki, jeśli chcielibyśmy użyć lokalnej.
+ * @font-face {
+ * font-family: 'Inter Custom';
+ * src: url('../fonts/Inter-Regular.woff2') format('woff2');
+ * }
+ */
+
+/* Upewnij się, że używasz "Inter" jako domyślnej, jak w nagłówku. */
+/* body {
+    font-family: 'Inter', sans-serif;
+} */
